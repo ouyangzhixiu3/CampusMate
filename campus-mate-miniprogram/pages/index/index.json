@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "CampusMate",
+  "usingComponents": {
+    "post-card": "/components/post-card/post-card"
+  }
+}

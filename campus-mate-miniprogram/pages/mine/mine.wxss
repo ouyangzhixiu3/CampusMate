@@ -1,0 +1,80 @@
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.avatar {
+  width: 112rpx;
+  height: 112rpx;
+  line-height: 112rpx;
+  border-radius: 56rpx;
+  text-align: center;
+  color: #5f6bff;
+  background: #fff;
+  font-size: 44rpx;
+  font-weight: 800;
+}
+
+.nickname {
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.school {
+  margin-top: 10rpx;
+  opacity: 0.88;
+}
+
+.menu {
+  margin-top: 28rpx;
+  padding: 0 28rpx;
+}
+
+.dev-switch {
+  margin-top: 24rpx;
+  padding: 24rpx;
+}
+
+.switch-title {
+  margin-bottom: 18rpx;
+  color: #5d6475;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.switch-row {
+  display: flex;
+  gap: 14rpx;
+  flex-wrap: wrap;
+}
+
+.switch-pill {
+  padding: 12rpx 22rpx;
+  border-radius: 999rpx;
+  color: #5f6bff;
+  background: #eef1ff;
+  font-size: 24rpx;
+}
+
+.switch-pill.active {
+  color: #fff;
+  background: #5f6bff;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 108rpx;
+  border-bottom: 1rpx solid #eef0f5;
+}
+
+.menu-item:last-child {
+  border-bottom: 0;
+}
+
+.arrow {
+  color: #a3a8b8;
+  font-size: 44rpx;
+}

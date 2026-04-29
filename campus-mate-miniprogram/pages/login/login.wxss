@@ -1,0 +1,70 @@
+.login-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 48rpx 28rpx;
+  background: linear-gradient(180deg, #eef1ff 0%, #f7f8fc 46%, #f7f8fc 100%);
+}
+
+.hero {
+  padding: 72rpx 12rpx 42rpx;
+}
+
+.brand {
+  color: #20243a;
+  font-size: 58rpx;
+  font-weight: 900;
+}
+
+.subtitle {
+  margin-top: 14rpx;
+  color: #6b7284;
+  font-size: 28rpx;
+}
+
+.login-card,
+.dev-card {
+  padding: 30rpx;
+}
+
+.login-btn {
+  margin: 0;
+}
+
+.hint {
+  margin-top: 22rpx;
+  color: #8b90a0;
+  font-size: 24rpx;
+  line-height: 1.6;
+}
+
+.dev-card {
+  margin-top: 24rpx;
+}
+
+.section-title {
+  margin-bottom: 22rpx;
+  color: #343a50;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+
+.dev-row {
+  display: flex;
+  gap: 16rpx;
+  flex-wrap: wrap;
+}
+
+.dev-btn {
+  flex: 1 1 180rpx;
+  height: 72rpx;
+  line-height: 72rpx;
+  border-radius: 999rpx;
+  color: #5f6bff;
+  background: #eef1ff;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.dev-btn::after {
+  border: 0;
+}

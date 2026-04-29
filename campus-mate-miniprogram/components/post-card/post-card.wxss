@@ -1,0 +1,78 @@
+.post-card {
+  box-sizing: border-box;
+  margin-top: 24rpx;
+  padding: 28rpx;
+  background: #fff;
+  border-radius: 20rpx;
+  box-shadow: 0 10rpx 24rpx rgba(31, 36, 51, 0.06);
+}
+
+.top-row,
+.meta-row,
+.bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.title {
+  flex: 1;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #1f2433;
+}
+
+.status {
+  flex-shrink: 0;
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  color: #fff;
+  background: #4f7cff;
+}
+
+.member-badge {
+  flex-shrink: 0;
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  color: #20bf6b;
+  background: #eaf8f0;
+}
+
+.status-2 {
+  background: #ff9f43;
+}
+
+.status-3,
+.status-4 {
+  background: #a3a8b8;
+}
+
+.meta-row {
+  justify-content: flex-start;
+  margin-top: 18rpx;
+  color: #697084;
+  font-size: 24rpx;
+}
+
+.tag {
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  color: #5163ff;
+  background: #eef1ff;
+}
+
+.desc {
+  margin-top: 18rpx;
+  color: #50586b;
+  line-height: 1.6;
+}
+
+.bottom-row,
+.publisher {
+  margin-top: 18rpx;
+  color: #8b90a0;
+  font-size: 24rpx;
+}

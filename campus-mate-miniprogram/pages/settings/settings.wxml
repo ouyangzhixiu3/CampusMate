@@ -1,0 +1,26 @@
+<view class="page">
+  <view class="user-card card">
+    <view class="avatar">{{userInfo.nickname ? userInfo.nickname.slice(0, 1) : 'C'}}</view>
+    <view class="info">
+      <view class="name">{{userInfo.nickname || '校园同学'}}</view>
+      <view class="meta">{{userInfo.school || '学校未填写'}}</view>
+    </view>
+  </view>
+
+  <view class="card detail-card">
+    <view class="row">
+      <text>学院</text>
+      <text>{{userInfo.college || '未填写'}}</text>
+    </view>
+    <view class="row">
+      <text>年级</text>
+      <text>{{userInfo.grade || '未填写'}}</text>
+    </view>
+    <view class="row">
+      <text>兴趣标签</text>
+      <text>{{userInfo.tags || '未填写'}}</text>
+    </view>
+  </view>
+
+  <button class="logout-btn" bindtap="logout">退出登录</button>
+</view>

@@ -1,0 +1,55 @@
+<view class="page">
+  <view class="form-card card">
+    <view class="field">
+      <view class="label">标题</view>
+      <input value="{{form.title}}" data-field="title" bindinput="onInput" placeholder="例如：今晚图书馆刷算法题" />
+    </view>
+    <view class="field">
+      <view class="label">分类</view>
+      <picker mode="selector" range="{{categories}}" value="{{categoryIndex}}" bindchange="onCategoryChange">
+        <view class="picker-text">{{categories[categoryIndex]}}</view>
+      </picker>
+    </view>
+    <view class="field">
+      <view class="label">描述</view>
+      <textarea value="{{form.description}}" data-field="description" bindinput="onInput" placeholder="写清楚时间安排、目标或偏好" />
+    </view>
+    <view class="field">
+      <view class="label">地点</view>
+      <input value="{{form.location}}" data-field="location" bindinput="onInput" placeholder="例如：图书馆三楼" />
+    </view>
+    <view class="two-col">
+      <view class="field">
+        <view class="label">开始日期</view>
+        <picker mode="date" value="{{form.date}}" bindchange="onDateChange">
+          <view class="picker-text">{{form.date || '选择日期'}}</view>
+        </picker>
+      </view>
+      <view class="field">
+        <view class="label">开始时间</view>
+        <picker mode="time" value="{{form.time}}" bindchange="onTimeChange">
+          <view class="picker-text">{{form.time || '选择时间'}}</view>
+        </picker>
+      </view>
+    </view>
+    <view class="two-col">
+      <view class="field">
+        <view class="label">结束日期</view>
+        <picker mode="date" value="{{form.endDate}}" bindchange="onEndDateChange">
+          <view class="picker-text">{{form.endDate || '选择日期'}}</view>
+        </picker>
+      </view>
+      <view class="field">
+        <view class="label">结束时间</view>
+        <picker mode="time" value="{{form.endTime}}" bindchange="onEndTimeChange">
+          <view class="picker-text">{{form.endTime || '选择时间'}}</view>
+        </picker>
+      </view>
+    </view>
+    <view class="field">
+      <view class="label">人数上限</view>
+      <input type="number" value="{{form.maxPeople}}" data-field="maxPeople" bindinput="onInput" />
+    </view>
+  </view>
+  <button class="primary-btn submit-btn" bindtap="submit">发布搭子</button>
+</view>

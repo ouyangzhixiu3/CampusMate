@@ -1,0 +1,12 @@
+.application-card { margin-bottom: 20rpx; padding: 26rpx; }
+.title { font-size: 32rpx; font-weight: 700; }
+.meta { margin-top: 12rpx; color: #697084; }
+.status { display: inline-block; margin-top: 16rpx; padding: 8rpx 16rpx; border-radius: 999rpx; color: #fff; background: #8b90a0; font-size: 22rpx; }
+.status-1 { background: #5f6bff; }
+.status-2 { background: #20bf6b; }
+.status-3 { background: #ff5f57; }
+.status-4 { background: #a3a8b8; }
+.status-5 { background: #a3a8b8; }
+.quit-btn { margin-top: 20rpx; height: 68rpx; line-height: 68rpx; border-radius: 34rpx; color: #fff; background: #ff9f43; font-size: 26rpx; }
+.quit-btn.withdraw { background: #5f6bff; }
+.quit-btn.reapply { background: #20bf6b; }

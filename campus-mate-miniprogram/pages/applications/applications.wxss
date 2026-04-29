@@ -1,0 +1,14 @@
+.apply-card { margin-bottom: 20rpx; padding: 26rpx; }
+.top { display: flex; align-items: center; justify-content: space-between; }
+.name { font-size: 32rpx; font-weight: 700; }
+.status { padding: 8rpx 16rpx; border-radius: 999rpx; color: #fff; background: #8b90a0; font-size: 22rpx; }
+.status-1 { background: #5f6bff; }
+.status-2 { background: #20bf6b; }
+.status-3 { background: #ff5f57; }
+.status-4,
+.status-5 { background: #a3a8b8; }
+.message { margin-top: 16rpx; color: #50586b; line-height: 1.6; }
+.actions { display: flex; gap: 18rpx; margin-top: 22rpx; }
+.mini { flex: 1; height: 68rpx; line-height: 68rpx; border-radius: 34rpx; color: #fff; font-size: 26rpx; }
+.approve { background: #5f6bff; }
+.reject { background: #ff5f57; }

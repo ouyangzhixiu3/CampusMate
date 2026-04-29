@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/profile-complete/profile-complete",
+    "pages/index/index",
+    "pages/publish/publish",
+    "pages/detail/detail",
+    "pages/mine/mine",
+    "pages/my-posts/my-posts",
+    "pages/my-joins/my-joins",
+    "pages/profile-edit/profile-edit",
+    "pages/notifications/notifications",
+    "pages/applications/applications",
+    "pages/members/members",
+    "pages/my-applications/my-applications",
+    "pages/settings/settings"
+  ],
+  "window": {
+    "navigationBarTitleText": "CampusMate",
+    "navigationBarBackgroundColor": "#6c63ff",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f6f7fb"
+  },
+  "tabBar": {
+    "color": "#7a7f8f",
+    "selectedColor": "#5f6bff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/publish/publish",
+        "text": "发布"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

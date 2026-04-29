@@ -1,0 +1,5 @@
+.section-title { margin: 20rpx 0 14rpx; color: #5d6475; font-weight: 700; }
+.member { display: flex; align-items: center; gap: 20rpx; margin-bottom: 18rpx; padding: 24rpx; }
+.avatar { width: 72rpx; height: 72rpx; line-height: 72rpx; border-radius: 36rpx; text-align: center; color: #fff; background: #5f6bff; font-weight: 800; }
+.name { font-size: 30rpx; font-weight: 700; }
+.meta { margin-top: 6rpx; color: #8b90a0; font-size: 24rpx; }

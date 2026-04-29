@@ -1,0 +1,55 @@
+.form-card {
+  padding: 28rpx;
+}
+
+.field {
+  margin-bottom: 28rpx;
+}
+
+.label {
+  margin-bottom: 12rpx;
+  color: #5d6475;
+  font-size: 24rpx;
+}
+
+.text-input,
+.text-area,
+.picker-text {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 22rpx 24rpx;
+  border: 2rpx solid #e8ebf5;
+  border-radius: 16rpx;
+  background: #f8f9fc;
+  color: #1f2433;
+  font-size: 30rpx;
+}
+
+.text-input,
+.picker-text {
+  min-height: 88rpx;
+}
+
+.text-input {
+  height: 88rpx;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.text-area {
+  min-height: 180rpx;
+}
+
+.picker-text {
+  display: flex;
+  align-items: center;
+}
+
+.input-placeholder {
+  color: #a3a8b8;
+  font-size: 30rpx;
+}
+
+.submit-btn {
+  margin-top: 32rpx;
+}

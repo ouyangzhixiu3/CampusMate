@@ -1,0 +1,16 @@
+<view class="page">
+  <view wx:if="{{applications.length}}">
+    <view wx:for="{{applications}}" wx:key="id" class="apply-card card">
+      <view class="top">
+        <view class="name">{{item.applicantName || '同学'}}</view>
+        <view class="status status-{{item.status}}">{{item.statusText}}</view>
+      </view>
+      <view class="message">{{item.message || '没有留言'}}</view>
+      <view class="actions" wx:if="{{item.status === 1}}">
+        <button class="mini approve" data-id="{{item.id}}" bindtap="approve">通过</button>
+        <button class="mini reject" data-id="{{item.id}}" bindtap="reject">拒绝</button>
+      </view>
+    </view>
+  </view>
+  <view wx:else class="empty">暂无申请</view>
+</view>

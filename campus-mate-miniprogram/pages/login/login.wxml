@@ -1,0 +1,18 @@
+<view class="login-page">
+  <view class="hero">
+    <view class="brand">CampusMate</view>
+    <view class="subtitle">校园搭子，从一次申请开始</view>
+  </view>
+
+  <view class="login-card card">
+    <button class="primary-btn login-btn" loading="{{loading}}" disabled="{{loading}}" bindtap="wxLogin">微信一键登录</button>
+    <view class="hint">本地开发默认使用 mock 模式，不会调用真实微信服务器。</view>
+  </view>
+
+  <view class="dev-card card">
+    <view class="section-title">本地测试账号</view>
+    <view class="dev-row">
+      <button wx:for="{{devUsers}}" wx:key="code" class="dev-btn" data-code="{{item.code}}" bindtap="devLogin">{{item.nickname}}</button>
+    </view>
+  </view>
+</view>

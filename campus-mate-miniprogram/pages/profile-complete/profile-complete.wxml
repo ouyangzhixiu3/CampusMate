@@ -1,0 +1,41 @@
+<view class="page">
+  <view class="tip-card card">
+    <view class="title">完善校园资料</view>
+    <view class="desc">填写后才能发布、申请和管理搭子。</view>
+  </view>
+
+  <view class="form-card card">
+    <view class="field">
+      <view class="label">昵称</view>
+      <input class="text-input" type="text" placeholder="请输入昵称" value="{{form.nickname}}" data-field="nickname" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">学校</view>
+      <input class="text-input" type="text" placeholder="请输入学校" value="{{form.school}}" data-field="school" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">学院</view>
+      <input class="text-input" type="text" placeholder="请输入学院" value="{{form.college}}" data-field="college" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">年级</view>
+      <input class="text-input" type="text" placeholder="例如：2023级" value="{{form.grade}}" data-field="grade" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">性别</view>
+      <picker mode="selector" range="{{genders}}" value="{{form.gender}}" bindchange="onGenderChange">
+        <view class="picker-text">{{genders[form.gender]}}</view>
+      </picker>
+    </view>
+    <view class="field">
+      <view class="label">兴趣标签</view>
+      <input class="text-input" type="text" placeholder="学习,跑步,项目" value="{{form.tags}}" data-field="tags" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">简介</view>
+      <textarea class="text-area" placeholder="介绍一下你自己" value="{{form.bio}}" data-field="bio" bindinput="onInput" />
+    </view>
+  </view>
+
+  <button class="primary-btn submit-btn" loading="{{saving}}" disabled="{{saving}}" bindtap="save">{{saving ? '保存中' : '完成并进入首页'}}</button>
+</view>

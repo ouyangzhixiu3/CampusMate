@@ -1,0 +1,65 @@
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  padding: 30rpx;
+}
+
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  border-radius: 48rpx;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #4f7cff, #7a5cff);
+  font-size: 38rpx;
+  font-weight: 900;
+}
+
+.name {
+  color: #20243a;
+  font-size: 34rpx;
+  font-weight: 900;
+}
+
+.meta {
+  margin-top: 8rpx;
+  color: #747b8f;
+  font-size: 25rpx;
+}
+
+.detail-card {
+  margin-top: 24rpx;
+  padding: 0 28rpx;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24rpx;
+  min-height: 96rpx;
+  align-items: center;
+  border-bottom: 1rpx solid #eef0f5;
+  color: #5d6475;
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.row text:last-child {
+  flex: 1;
+  color: #20243a;
+  text-align: right;
+}
+
+.logout-btn {
+  margin-top: 32rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  border-radius: 44rpx;
+  color: #ff4d4f;
+  background: #fff;
+  font-weight: 800;
+}

@@ -1,0 +1,38 @@
+.form-card {
+  padding: 28rpx;
+}
+
+.field {
+  margin-bottom: 28rpx;
+}
+
+.label {
+  margin-bottom: 12rpx;
+  color: #5d6475;
+  font-size: 24rpx;
+}
+
+input,
+textarea,
+.picker-text {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 80rpx;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  background: #f6f7fb;
+}
+
+textarea {
+  height: 180rpx;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+}
+
+.submit-btn {
+  margin-top: 32rpx;
+}

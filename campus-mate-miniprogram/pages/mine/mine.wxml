@@ -1,0 +1,43 @@
+<view class="page">
+  <view class="profile gradient-header">
+    <view class="avatar">{{userInfo.nickname ? userInfo.nickname.slice(0, 1) : 'C'}}</view>
+    <view>
+      <view class="nickname">{{userInfo.nickname || '校园同学'}}</view>
+      <view class="school">{{userInfo.school || '深圳技术大学'}}</view>
+    </view>
+  </view>
+
+  <view class="dev-switch card">
+    <view class="switch-title">本地调试用户</view>
+    <view class="switch-row">
+      <view wx:for="{{mockUsers}}" wx:key="*this" class="switch-pill {{userInfo.nickname === item ? 'active' : ''}}" data-nickname="{{item}}" bindtap="switchUser">{{item}}</view>
+    </view>
+  </view>
+
+  <view class="menu card">
+    <view class="menu-item" bindtap="goProfileEdit">
+      <text>编辑资料</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-item" bindtap="goNotifications">
+      <text>通知中心</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-item" bindtap="goMyApplications">
+      <text>我的申请</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-item" bindtap="goMyPosts">
+      <text>我的发布</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-item" bindtap="goMyJoins">
+      <text>我的加入</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-item" bindtap="goSettings">
+      <text>设置</text>
+      <text class="arrow">›</text>
+    </view>
+  </view>
+</view>

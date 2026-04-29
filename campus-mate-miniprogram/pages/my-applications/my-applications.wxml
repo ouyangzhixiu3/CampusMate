@@ -1,0 +1,16 @@
+<view class="page">
+  <view wx:if="{{applications.length}}">
+    <view wx:for="{{applications}}" wx:key="id" class="application-card card">
+      <view bindtap="goDetail" data-postid="{{item.postId}}">
+        <view class="title">{{item.post.title}}</view>
+        <view class="meta">{{item.post.category}} · {{item.post.location || '地点待定'}}</view>
+        <view class="meta">{{item.post.startTime}} - {{item.post.endTime}}</view>
+        <view class="status status-{{item.status}}">{{item.statusText}}</view>
+      </view>
+      <button wx:if="{{item.status === 1}}" class="quit-btn withdraw" data-id="{{item.id}}" bindtap="withdraw">撤回申请</button>
+      <button wx:elif="{{item.status === 2 && (item.post.status === 1 || item.post.status === 2)}}" class="quit-btn" data-id="{{item.id}}" bindtap="quit">退出搭子</button>
+      <button wx:elif="{{(item.status === 4 || item.status === 5) && item.post.status === 1}}" class="quit-btn reapply" data-postid="{{item.postId}}" bindtap="reapply">重新申请</button>
+    </view>
+  </view>
+  <view wx:else class="empty">你还没有申请过搭子</view>
+</view>

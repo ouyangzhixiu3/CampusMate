@@ -1,0 +1,6 @@
+<view class="page">
+  <view wx:if="{{posts.length}}">
+    <post-card wx:for="{{posts}}" wx:key="id" post="{{item}}" current-user-id="{{userId}}" show-joined-badge="{{true}}" bind:tapcard="goDetail" />
+  </view>
+  <view wx:else class="empty">你还没有参与过搭子</view>
+</view>

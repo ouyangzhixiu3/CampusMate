@@ -1,0 +1,21 @@
+# Java / Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WeChat DevTools local private config
+campus-mate-miniprogram/project.private.config.json
+
+# Local environment files
+.env
+.env.*

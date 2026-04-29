@@ -1,0 +1,41 @@
+<view class="page" wx:if="{{post}}">
+  <view class="detail-card card">
+    <view class="title">{{post.title}}</view>
+    <view class="row">
+      <text class="tag">{{post.category}}</text>
+      <text class="status status-{{post.status}}">{{post.statusText}}</text>
+    </view>
+    <view class="desc">{{post.description || '暂无描述'}}</view>
+    <view class="info">地点：{{post.location || '地点待定'}}</view>
+    <view class="info">时间：{{post.startTime || '时间待定'}} - {{post.endTime || '结束待定'}}</view>
+    <view class="info">报名截止：{{post.applyDeadline || post.startTime || '截止待定'}}</view>
+    <view class="info">人数：{{post.currentPeople}} / {{post.maxPeople}}</view>
+    <view class="info">发布人：{{post.publisherName}}</view>
+  </view>
+
+  <view class="join-card card" wx:if="{{isOwner}}">
+    <view class="application-state">已加入（发布人）</view>
+    <button class="tool-btn" bindtap="goMembers">成员列表</button>
+    <button wx:if="{{post.status === 1}}" class="tool-btn" bindtap="goApplications">申请管理</button>
+    <button wx:if="{{post.status === 1 || post.status === 2}}" class="tool-btn danger" bindtap="cancelPost">取消活动</button>
+    <button wx:if="{{post.status === 5}}" class="tool-btn warn" bindtap="finishPost">结束活动</button>
+  </view>
+
+  <view class="join-card card" wx:else>
+    <view wx:if="{{myApplication}}" class="application-state">
+      {{myApplication.status === 2 ? '已加入' : '申请状态：' + myApplication.statusText}}
+    </view>
+    <textarea wx:if="{{!myApplication || myApplication.status === 4 || myApplication.status === 5}}" value="{{joinMessage}}" bindinput="onMessageInput" placeholder="给发布人留句话，可不填" />
+    <button wx:if="{{!myApplication && post.status === 1}}" class="primary-btn" bindtap="joinPost">申请加入</button>
+    <button wx:elif="{{!myApplication && post.status === 2}}" class="primary-btn" disabled="true">已满员</button>
+    <button wx:elif="{{!myApplication && post.status === 5}}" class="primary-btn" disabled="true">活动进行中</button>
+    <button wx:elif="{{!myApplication && post.status === 3}}" class="primary-btn" disabled="true">活动已结束</button>
+    <button wx:elif="{{!myApplication && post.status === 4}}" class="primary-btn" disabled="true">活动已取消</button>
+    <button wx:elif="{{myApplication.status === 1}}" class="primary-btn warn" bindtap="withdrawJoin">撤回申请</button>
+    <button wx:elif="{{myApplication.status === 2 && (post.status === 1 || post.status === 2)}}" class="primary-btn quit" bindtap="quitJoin">退出搭子</button>
+    <button wx:elif="{{myApplication.status === 2 && post.status === 5}}" class="primary-btn" disabled="true">活动进行中，不能退出</button>
+    <button wx:elif="{{myApplication.status === 2}}" class="primary-btn" disabled="true">已参与</button>
+    <button wx:elif="{{(myApplication.status === 4 || myApplication.status === 5) && post.status === 1}}" class="primary-btn" bindtap="joinPost">重新申请</button>
+    <button wx:else class="primary-btn" disabled="true">{{myApplication.statusText}}</button>
+  </view>
+</view>

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="section-title">发布人</view>
+  <view class="member card" wx:if="{{publisher}}">
+    <view class="avatar">{{publisher.nickname.slice(0, 1)}}</view>
+    <view><view class="name">{{publisher.nickname}}</view><view class="meta">{{publisher.school}}</view></view>
+  </view>
+
+  <view class="section-title">已通过成员</view>
+  <view wx:if="{{members.length}}">
+    <view wx:for="{{members}}" wx:key="userId" class="member card">
+      <view class="avatar">{{item.nickname.slice(0, 1)}}</view>
+      <view><view class="name">{{item.nickname}}</view><view class="meta">{{item.school}}</view></view>
+    </view>
+  </view>
+  <view wx:else class="empty">暂无成员</view>
+</view>

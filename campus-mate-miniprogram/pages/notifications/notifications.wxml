@@ -1,0 +1,11 @@
+<view class="page">
+  <button class="read-all" bindtap="readAll">全部已读</button>
+  <view wx:if="{{notifications.length}}">
+    <view wx:for="{{notifications}}" wx:key="id" class="notice card {{item.isRead === 0 ? 'unread' : ''}}" data-id="{{item.id}}" bindtap="read">
+      <view class="notice-title">{{item.title}}<text wx:if="{{item.isRead === 0}}" class="dot">未读</text></view>
+      <view class="notice-content">{{item.content}}</view>
+      <view class="notice-time">{{item.createTime}}</view>
+    </view>
+  </view>
+  <view wx:else class="empty">暂无通知</view>
+</view>

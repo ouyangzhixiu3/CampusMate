@@ -1,0 +1,48 @@
+page {
+  background: #f6f7fb;
+}
+
+.post-wrap {
+  margin-top: 24rpx;
+  padding: 0 18rpx 20rpx;
+  background: #f0f3ff;
+  overflow: hidden;
+}
+
+.post-wrap post-card {
+  display: block;
+}
+
+.post-wrap .post-card {
+  padding: 28rpx 10rpx 18rpx;
+  background: transparent;
+  margin-top: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14rpx;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 10rpx;
+  padding: 0 0 0;
+  overflow: hidden;
+}
+
+.actions button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 64rpx;
+  line-height: 64rpx;
+  margin: 0;
+  border-radius: 30rpx;
+  color: #5f6bff;
+  background: #fff;
+  font-size: 24rpx;
+  padding: 0;
+  white-space: nowrap;
+}

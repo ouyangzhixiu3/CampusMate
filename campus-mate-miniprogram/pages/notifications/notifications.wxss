@@ -1,0 +1,7 @@
+.read-all { margin: 0 0 20rpx; height: 72rpx; line-height: 72rpx; border-radius: 36rpx; color: #5f6bff; background: #eef1ff; font-size: 26rpx; }
+.notice { margin-bottom: 20rpx; padding: 26rpx; border-left: 8rpx solid transparent; }
+.notice.unread { border-left-color: #5f6bff; }
+.notice-title { font-size: 30rpx; font-weight: 700; }
+.dot { margin-left: 12rpx; padding: 4rpx 12rpx; border-radius: 999rpx; color: #fff; background: #ff5f57; font-size: 20rpx; }
+.notice-content { margin-top: 12rpx; color: #50586b; line-height: 1.6; }
+.notice-time { margin-top: 12rpx; color: #8b90a0; font-size: 24rpx; }

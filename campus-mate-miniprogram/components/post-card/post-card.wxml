@@ -1,0 +1,17 @@
+<view class="post-card" bindtap="handleTap">
+  <view class="top-row">
+    <view class="title">{{post.title}}</view>
+    <view wx:if="{{isOwner || post.joined || showJoinedBadge}}" class="member-badge">已加入</view>
+    <view class="status status-{{post.status}}">{{post.statusText}}</view>
+  </view>
+  <view class="meta-row">
+    <text class="tag">{{post.category}}</text>
+    <text>{{post.location || '地点待定'}}</text>
+  </view>
+  <view class="desc">{{post.description}}</view>
+  <view class="bottom-row">
+    <text>{{post.startTime || '时间待定'}}{{post.endTime ? ' - ' + post.endTime : ''}}</text>
+    <text>{{post.currentPeople}}/{{post.maxPeople}} 人</text>
+  </view>
+  <view class="publisher">发布人：{{post.publisherName}}{{isOwner ? '（我）' : ''}}</view>
+</view>

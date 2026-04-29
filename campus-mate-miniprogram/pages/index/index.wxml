@@ -1,0 +1,24 @@
+<view class="page index-page">
+  <view class="gradient-header">
+    <view class="brand">CampusMate</view>
+    <view class="subtitle">今天想找什么搭子？</view>
+  </view>
+
+  <view class="search-card">
+    <input class="search-input" placeholder="搜索标题、描述或地点" value="{{keyword}}" bindinput="onKeywordInput" confirm-type="search" bindconfirm="onSearch" />
+    <button class="search-btn" bindtap="onSearch">搜索</button>
+  </view>
+
+  <scroll-view class="category-scroll" scroll-x>
+    <view class="category-list">
+      <view wx:for="{{categories}}" wx:key="*this" class="category-pill {{activeCategory === item ? 'active' : ''}}" data-category="{{item}}" bindtap="selectCategory">{{item}}</view>
+    </view>
+  </scroll-view>
+
+  <view wx:if="{{posts.length}}">
+    <post-card wx:for="{{posts}}" wx:key="id" post="{{item}}" current-user-id="{{userId}}" bind:tapcard="goDetail" />
+  </view>
+  <view wx:else class="empty">还没有相关搭子，去发布一个吧</view>
+
+  <view class="float-publish" bindtap="goPublish">发布</view>
+</view>

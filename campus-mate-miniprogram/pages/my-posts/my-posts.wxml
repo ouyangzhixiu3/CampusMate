@@ -1,0 +1,14 @@
+<view class="page">
+  <view wx:if="{{posts.length}}">
+    <view wx:for="{{posts}}" wx:key="id" class="post-wrap card">
+      <post-card post="{{item}}" bind:tapcard="goDetail" />
+      <view class="actions">
+        <button catchtap="goApplications" data-id="{{item.id}}">申请管理</button>
+        <button catchtap="goMembers" data-id="{{item.id}}">成员列表</button>
+        <button catchtap="finishPost" data-id="{{item.id}}" disabled="{{item.status === 3 || item.status === 4}}">结束</button>
+        <button catchtap="cancelPost" data-id="{{item.id}}" disabled="{{item.status === 3 || item.status === 4}}">取消</button>
+      </view>
+    </view>
+  </view>
+  <view wx:else class="empty">你还没有发布过搭子</view>
+</view>
